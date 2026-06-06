@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Intsys Technologies</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="images/Red%20onlyIntsys%20logo.jpg">
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/Intsys%20logo.avif" alt="Intsys Technologies" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="surveillance.html">Surveillance Solutions</a></li>
+                <li><a href="weighing.html">Weighing Solutions</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Contact Us</a>
+        </div>
+    </nav>
+
+    <header class="page-header"
+        style="background-image: url('assets/contact_hero_branded.png'); background-position: center 15%; position: relative;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" style="z-index: 2;">
+            <h1 style="color: white; margin-top: 60px;">Get in Touch</h1>
+            <p style="color: white;">Request a site survey or discuss your enterprise requirements.</p>
+        </div>
+    </header>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 class="text-primary mb-2">Contact Information</h2>
+                    <p class="mb-3">Our enterprise security consultants are ready to assist you.</p>
+
+                    <div class="info-block">
+                        <h4 class="mb-1">Email</h4>
+                        <p><a href="mailto:sales@intsystechnologies.com">sales@intsystechnologies.com</a></p>
+                        <p><a href="mailto:aditig@intsystechnologies.co.in">aditig@intsystechnologies.co.in</a></p>
+                    </div>
+
+                    <div class="info-block mt-2">
+                        <h4 class="mb-1">Phone</h4>
+                        <p>+91 8655901247</p>
+                        <p>+91 7045375413</p>
+                    </div>
+
+                    <div class="info-block mt-2">
+                        <h4 class="mb-1">Our Offices</h4>
+                        <p>R. H. No. - 3, Shalom Garden, Kanakia Road, Beverly Park, Mira Road (East), Maharashtra,
+                            401107</p>
+                        <p class="mt-1">Shalom Garden, Shiv Sena Gali, Unique Gardens, Beverly Park, Mira Road, Mira
+                            Bhayandar, Maharashtra 401105</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2 class="mb-2">Send us a message</h2>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company Name *</label>
+                            <input type="text" id="company" required placeholder="Acme Corp">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Work Email *</label>
+                                <input type="email" id="email" required placeholder="john@acmecorp.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" required placeholder="+91 00000 00000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">Area of Interest *</label>
+                            <select id="interest" required>
+                                <option value="">Select an option...</option>
+                                <option value="surveillance">Surveillance Solutions & CCTV</option>
+                                <option value="entrance">Entrance Automation</option>
+                                <option value="weighing">Industrial Weighing (SCAIME)</option>
+                                <option value="other">Other Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details / Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Intsys Technologies</h3>
+                <p>20+ years of enterprise surveillance and industrial weighing solutions across India.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Email: sales@intsystechnologies.com</p>
+                <p>Phone: +91 8655901247 / 7045375413</p>
+            </div>
+            <div class="footer-col">
+                <h3>Our Offices</h3>
+                <p>R. H. No. - 3, Shalom Garden, Kanakia Road, Beverly Park, Mira Road (East), Maharashtra, 401107</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Intsys Technologies Pvt Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
